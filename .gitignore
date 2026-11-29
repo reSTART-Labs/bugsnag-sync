@@ -1,0 +1,6 @@
+build
+.DS_Store
+bugsnag-exporter
+bugsnag-sync
+data/
+.env
